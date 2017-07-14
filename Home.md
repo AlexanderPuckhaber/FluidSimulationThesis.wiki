@@ -1,4 +1,4 @@
-# Alexander Puckhaber's FluidSimulationThesisWiki
+# Alexander Puckhaber's FluidSimulationThesis Wiki
 This wiki contains the researcher's notes and documentation for the source code that will be created someday.
 ## Project Overview 
 The goal of this thesis project is to research Smoothed Particle Hydrodynamics (SPH) simulation programs, especially recent ones that are GPU accelerated, and improve an existing program to increase performance.
