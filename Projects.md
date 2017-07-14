@@ -7,7 +7,7 @@ List of projects the researcher has looked at, analyzed, or tinkered with
 
 ### GridFluidSim3D
 
-### AQUAGPUSPH
+### [AQUAGPUSPH](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/AQUAGPUSPH#aquagpusph)
 
 ### sphfluid by finallyjustice
 
