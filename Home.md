@@ -8,6 +8,6 @@ Possible improvements include:
 
 **[Adaptive Particle Resolution]** method to represent stable groups of particles with single particle approximations
 
-## Research Notes //link this to page
+## [Research Notes](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/Research-Notes#research-notes) //link this to page
 The researcher's notes are available here for organizational purposes as well as public use.
 
