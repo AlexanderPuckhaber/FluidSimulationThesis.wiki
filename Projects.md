@@ -9,3 +9,10 @@ List of projects the researcher has looked at, analyzed, or tinkered with
 
 ### AQUAGPUSPH
 
+### sphfluid by finallyjustice
+
+### Fluids v3
+
+### pbsproject
+
+
