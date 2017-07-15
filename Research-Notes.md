@@ -1,4 +1,4 @@
-# Research Notes
+# [Research Notes](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/Projects#projects)
 Here are some different categories of notes:
 ## Projects
 Notes on existing SPH projects discuss:
