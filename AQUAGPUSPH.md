@@ -4,13 +4,15 @@
 Open source OpenCL implementation of SPH which has good performance.
 
 ### Links
+[Paper](https://pdfs.semanticscholar.org/862c/c2c637dc02134804248ebb05d6e58716cf8a.pdf)
+
 [Github](https://github.com/sanguinariojoe/aquagpusph)
 
 [Website](http://canal.etsin.upm.es/aquagpusph/)
 
 [Wiki](http://canal.etsin.upm.es/aquagpusph/wiki/index.php/Main_Page)
 
-[Paper](https://pdfs.semanticscholar.org/862c/c2c637dc02134804248ebb05d6e58716cf8a.pdf)
+[Doxygen](http://canal.etsin.upm.es/aquagpusph/doc/doxygen/stable/index.html)
 
 ### Language(s)
 C++, OpenCL
