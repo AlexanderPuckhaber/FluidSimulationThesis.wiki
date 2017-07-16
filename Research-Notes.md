@@ -1,6 +1,6 @@
 # Research Notes
 Here are some different categories of notes:
-## [Projects and Frameworks](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/Projects#projects)
+## [Projects and Frameworks](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/Projects-and-Frameworks#projects-and-frameworks)
 Notes on existing SPH projects discuss:
 
 **Papers** //link later
