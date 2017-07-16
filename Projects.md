@@ -4,19 +4,19 @@ List of projects and frameworks the researcher has looked at, analyzed, or tinke
 
 ## Frameworks
 
-### Aboria
+Aboria
 
 
 ## Looked at/Tried to compile
 
-### GridFluidSim3D
+GridFluidSim3D
 
-### [AQUAGPUSPH](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/AQUAGPUSPH#aquagpusph)
+[AQUAGPUSPH](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/AQUAGPUSPH#aquagpusph)
 
-### sphfluid by finallyjustice
+sphfluid by finallyjustice
 
-### Fluids v3
+Fluids v3
 
-### pbsproject
+pbsproject
 
 
