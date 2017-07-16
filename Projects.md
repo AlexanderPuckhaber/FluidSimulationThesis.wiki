@@ -1,10 +1,6 @@
 # Projects
 
-List of projects and frameworks the researcher has looked at, analyzed, or tinkered with
-
-## Frameworks
-
-Aboria
+List of projects the researcher has looked at, analyzed, or tinkered with
 
 
 ## Looked at/Tried to compile
