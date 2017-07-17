@@ -6,7 +6,7 @@ List of projects the researcher has looked at, analyzed, or tinkered with
 
 [Aboria](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/Aboria#aboria)
 
-[SPHysics]
+[SPHysics](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/SPHysics#sphysics)
 
 
 ## Looked at/Tried to compile
