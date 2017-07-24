@@ -4,12 +4,12 @@
 A powerful SPH framework used for research. It supports solids, GPU acceleration, and many other things. It is very well documented.
 
 ### Links
-[Website](https://wiki.manchester.ac.uk/sphysics/index.php/Main_Page)
+[Website](http://dual.sphysics.org/)
 
 [Paper, Github, Website, Wiki, Doxygen, etc]
 
 ### Language(s)
-[ex. C++, OpenCL]
+C++, CUDA
 
 ### Compilation Notes
 [fill this out]
@@ -26,3 +26,4 @@ EXTREMELY well commented code, in 4 languages!
 
 ### Tinkering Notes
 [should link to a repository with some logs :)]
+Will be difficult to tinker with as adding even simple variables involves touching about a dozen files (see manual)
