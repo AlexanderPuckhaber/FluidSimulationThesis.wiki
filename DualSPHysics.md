@@ -1,4 +1,4 @@
-# SPHysics
+# DualSPHysics
 
 ### Description
 A powerful SPH framework used for research. It supports solids, GPU acceleration, and many other things. It is very well documented.
