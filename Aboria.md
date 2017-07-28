@@ -9,7 +9,7 @@ Seems to be a recent (2017) framework for researchers to start using SPH. It men
 [Website](https://martinjrobins.github.io/Aboria/)
 
 ### Language(s)
-[ex. C++, OpenCL]
+C++, some Python
 
 ### Compilation Notes
 [fill this out]
