@@ -1,0 +1,5 @@
+# Simulating Diffusion in PySPH
+The PySPH software makes it easy to add new variables to particles. To add a solute to a solution of SPH particles, all the researcher has to do is add a variable for the solute concentration for all the particles.
+
+### Diffusion Equations
+Chemicals such as table salt (NaCL) tend to dissolve in water. However, they take time to dissolve, spreading outward from high concentration to low. 
