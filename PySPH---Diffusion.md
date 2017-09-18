@@ -6,6 +6,8 @@ Chemicals such as table salt (NaCL) tend to dissolve in water. However, they tak
 
 [Diffusion code found here](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/sph/misc/diffusion.py)
 
+It was tested in the hydrostatic_tank_materials test program, which I modified from hydrostatic_tank. In it, there is a tank filled with liquid. The particle in the bottom center starts with a material concentration of 50.0, and all the other particles are initialized with 5.0
+
 Here is what the [first draft](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/commit/f1425724e326cba8a42a50e30e719a1902bbba39#diff-da58693576ff6894ee7865a3812e6057) looked like:
 
 material_amount:
@@ -20,4 +22,8 @@ material_amount:
 material_velocity:
 ![material_amount_gif](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/examples/hydrostatic_tank_tests/366949/animated_diffusion_material_velocity.gif?raw=true)
 
+### Conclusion:
+WIJ is definitely a value over 1.00, because when it is multiplied, the material_velocity is much greater. As a result, the solute spreads more quickly.
+
+The approach that multiplies the material_velocity by WIJ is definitely better because it effectively makes the diffusion speed smoother. Looking at the first frame of material_velocity for the version *without* WIJ, the material velocity is constant in the nearest neighbors to the high concentration particle. In reality, the closest of the nearest neighbors should have more material flowing, so the second approach is better. Additionally, there seems to be some noise in the form of shockwave formations in the material_velocity for the first version. The nearest neighbors list has a strict cutoff distance, so it could be that there are actually shockwaves in the fluid that are messing with the diffusion. The second approach doesn't have this problem because the material_velocity is blended with distance, which falls of to zero for the particles on the edge of the radius.
 
