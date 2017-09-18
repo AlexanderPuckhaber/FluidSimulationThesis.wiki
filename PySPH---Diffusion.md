@@ -6,7 +6,7 @@ Chemicals such as table salt (NaCL) tend to dissolve in water. However, they tak
 
 [Diffusion code found here](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/sph/misc/diffusion.py)
 
-It was tested in the hydrostatic_tank_materials test program, which I modified from hydrostatic_tank. In it, there is a tank filled with liquid. The particle in the bottom center starts with a material concentration of 50.0, and all the other particles are initialized with 5.0
+It was tested in the [hydrostatic_tank_materials](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/examples/hydrostatic_tank_materials.py) test program, which I modified from hydrostatic_tank. In it, there is a tank filled with liquid. The particle in the bottom center starts with a material concentration of 50.0, and all the other particles are initialized with 5.0
 
 Here is what the [first draft](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/commit/f1425724e326cba8a42a50e30e719a1902bbba39#diff-da58693576ff6894ee7865a3812e6057) looked like:
 
