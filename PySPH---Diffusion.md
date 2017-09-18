@@ -11,4 +11,4 @@ material_amount:
 
 material_velocity:
 
-![material_velocity_gif](https://i.imgur.com/EOvVJUj.gif "blah")
+![material_amount_gif](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/examples/hydrostatic_tank_tests/366949/animated_diffusion_material_amount.gif?raw=true)
