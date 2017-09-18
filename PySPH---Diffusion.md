@@ -6,7 +6,8 @@ Chemicals such as table salt (NaCL) tend to dissolve in water. However, they tak
 
 [Diffusion code found here](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/sph/misc/diffusion.py)
 
-Here is what it looks like:
+Here is what the (first draft)[https://github.com/AlexanderPuckhaber/FluidSimulationThesis/commit/f1425724e326cba8a42a50e30e719a1902bbba39#diff-da58693576ff6894ee7865a3812e6057] looked like:
+
 material_amount:
 ![material_amount_gif](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/examples/hydrostatic_tank_tests/366949/animated_diffusion_material_amount.gif?raw=true)
 material_velocity:
