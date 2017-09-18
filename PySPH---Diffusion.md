@@ -10,6 +10,5 @@ Here is what it looks like:
 material_amount:
 
 material_velocity:
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/o7vIL"><a href="//imgur.com/o7vIL">Diffusion Test - Showing material_velocity</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
-![material_velocity_gif](https://i.imgur.com/EOvVJUj.gifv "blah")
+![material_velocity_gif](https://i.imgur.com/EOvVJUj.gif "blah")
