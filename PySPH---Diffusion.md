@@ -12,4 +12,4 @@ material_amount:
 material_velocity:
 
 ![material_velocity_gif](https://i.imgur.com/EOvVJUj.gifv)
-![](https://i.imgur.com/EOvVJUj.gifv)
+![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
