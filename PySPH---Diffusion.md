@@ -10,4 +10,5 @@ Here is what it looks like:
 material_amount:
 
 material_velocity:
-![material_velocity_gif](https://imgur.com/a/o7vIL)
+
+![material_velocity_gif](https://i.imgur.com/EOvVJUj.gifv)
