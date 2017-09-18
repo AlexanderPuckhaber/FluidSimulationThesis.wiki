@@ -16,8 +16,7 @@ material_velocity:
 Here is what the [second draft](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/commit/366949f7b8aed31824da0461c92e2e015a41d09e#diff-da58693576ff6894ee7865a3812e6057) looks like. In this version, the diffusion_velocity is multiplied by WIJ, which is the kernel interaction value between the destination and source particles.
 
 material_amount:
-![material_amount_gif]
-(https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/examples/hydrostatic_tank_tests/f142572/animated_diffusion_material_amount.gif?raw=true)
+![material_amount_gif](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/examples/hydrostatic_tank_tests/f142572/animated_diffusion_material_amount.gif?raw=true)
 material_velocity:
 ![material_velocity_gif]
 (https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/examples/hydrostatic_tank_tests/f142572/animated_diffusion_material_velocity.gif?raw=true)
