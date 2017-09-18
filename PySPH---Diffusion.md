@@ -8,7 +8,6 @@ Chemicals such as table salt (NaCL) tend to dissolve in water. However, they tak
 
 Here is what it looks like:
 material_amount:
-
-material_velocity:
-
 ![material_amount_gif](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/examples/hydrostatic_tank_tests/366949/animated_diffusion_material_amount.gif?raw=true)
+material_velocity:
+![material_amount_gif](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/examples/hydrostatic_tank_tests/366949/animated_diffusion_material_velocity.gif?raw=true)
