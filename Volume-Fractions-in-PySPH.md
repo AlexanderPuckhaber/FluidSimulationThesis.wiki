@@ -5,3 +5,4 @@ Volume Fractions is a method to simulate multiple materials in SPH. Instead of h
 ### Different methods
 
 [Krištof, P., Beneš, B., Křivánek, J., & Št'ava, O. (2009)](http://hpcg.purdue.edu/bbenes/papers/Kristof09EG.pdf)
+Hydraulic erosion using smoothed particle hydrodynamics
