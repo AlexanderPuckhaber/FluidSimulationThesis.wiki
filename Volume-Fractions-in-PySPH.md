@@ -6,3 +6,5 @@ Volume Fractions is a method to simulate multiple materials in SPH. Instead of h
 
 [Krištof, P., Beneš, B., Křivánek, J., & Št'ava, O. (2009)](http://hpcg.purdue.edu/bbenes/papers/Kristof09EG.pdf)
 Hydraulic erosion using smoothed particle hydrodynamics
+
+In this paper, erosion from rivers is simulated in 3D using SPH. Erosion in rivers occurs when the shear force of water picks up particulates such as mud or silt from the bottom. The solid material is suspended in the water, and slowly settles down to the bottom, depositing when the liquid velocity is low.
