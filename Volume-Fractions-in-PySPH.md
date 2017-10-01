@@ -17,3 +17,11 @@ Multiple-fluid SPH simulation using a mixture model.
 In this paper, the researchers demonstrate a versatile framework for simulating multiphase flow. They use the standard Volume Fraction technique, in which mixture particles consist of fractions of different phases/materials.
 
 Their technique can handle diffusion, miscible and immiscible flows, interactions between liquid and gas, and chemical reactions. 
+
+**The Mixture Particle**
+
+It has a density, velocity, and pressure. It also can contain multiple phases with their own densities, velocities, and pressures.
+
+They use a term called *drift velocity*, which are the different directions the volume fractions of a particle are going. There is a nice diagram of how the sum of the phase velocities is the velocity of the mixture particle, and how the mixture velocity is then subtracted from the phase velocities to obtain the drift velocities.
+
+What isn't clear to me is how the equations work. It takes a while just to write out what each symbol means, let alone understand the relationships between them. I will have to look at this more.
