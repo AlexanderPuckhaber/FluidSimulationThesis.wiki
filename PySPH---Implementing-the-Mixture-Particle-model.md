@@ -1,0 +1,14 @@
+## The Mixture Particle Model
+
+The volume fraction technique outlined in [insert source] uses a *Mixture Particle*, a SPH particle that includes multiple phases/materials within itself using the Volume Fraction method.
+
+It has all the standard SPH properties such as position, velocity, acceleration, mass, density, volume, etc. However, the different phases/materials can have different properties. For example, PySPH keeps track of spring force data for solids in a dozen variables. The Mixture Particle must contain all data for the phases/materials, data on the volume fractions of the phases/materials, as well as mixing velocities of the phases/materials for modeling diffusion. Finally, it must also condense the diverse properties into a total volume, mass, density, etc. for the ordinary SPH interactions.
+
+### Using the MixtureParticle class to make custom Mixture Particles
+
+The MixtureParticle class is designed to hold all the data for the *template* of a Mixture Particle. It is constructed with base properties, and different phases/materials are added to it. 
+
+It generates a dict of properties that looks like this example [water and oil]:
+{'x':0, 'y':0, 'z': 0, 'h':5, other base values, 'water__frac':0.8, 'water_m': 0.1, 'oil__frac':0.2, 'oil_m':0.09}
+
+These properties and default values can be used in the create_particles method to make a bunch of Mixture Particles. 
