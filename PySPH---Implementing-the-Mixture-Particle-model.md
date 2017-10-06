@@ -15,3 +15,9 @@ It generates a dict of properties that looks like this example [water and oil]:
 These properties and default values can be used in the create_particles method to make a bunch of Mixture Particles. 
 
 ### Equations of State for Mixture Particles
+
+[put stuff here]
+
+### Mixing Mixture Particles
+
+[put stuff here]
