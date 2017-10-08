@@ -16,8 +16,14 @@ These properties and default values can be used in the create_particles method t
 
 ### Equations of State for Mixture Particles
 
-[put stuff here]
+[put more here, link stuff]
+
+The Volume Fraction method requires that all particles maintain near-constant volume. Depending on the properties of the component phases/materials, properties such as overall mass, density, etc. can change; however for the Volume Fractions to have meaning, the Mixture Particle must have a constant volume [find source].
+
+Unfortunately, PySPH doesn't seem to have good support for weakly compressible liquids with different densities (It probably has good support for gases because it has programs to handle shockwaves and such, but I haven't investigated). The rayleigh_taylor.py [find link] program simulates the interaction between fluids with different densities, where the less dense fluid is below the fluid with greater density. This setup is unstable, and leads to a Rayleigh-Taylor instability. The example program creates a process_term that differentiates the target densities (rho0) and pressures (p0) of the liquids and injects them into the equations.
+
+Creating 
 
 ### Mixing Mixture Particles
 
-[put stuff here]
+[put stuff here, link stuff]
