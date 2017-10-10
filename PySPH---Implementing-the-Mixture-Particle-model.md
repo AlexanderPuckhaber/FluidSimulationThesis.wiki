@@ -6,7 +6,7 @@ It has all the standard SPH properties such as position, velocity, acceleration,
 
 ### Using the MixtureParticle class to make custom Mixture Particles
 
-The MixtureParticle class is designed to hold all the data for the *template* of a Mixture Particle. It is constructed with base properties, and different phases/materials are added to it. 
+The [MixtureParticle](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/master/pysph/sph/misc/mixture_particle.py) class is designed to hold all the data for the *template* of a Mixture Particle. It is constructed with base properties, and different phases/materials are added to it. 
 
 It generates a dict of properties that looks like this example [water and oil]:
 
