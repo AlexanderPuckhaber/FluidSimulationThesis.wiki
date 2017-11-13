@@ -9,7 +9,7 @@ Easy to use SPH framework written in Python. Option to compile to C at runtime f
 [Website](https://pysph.readthedocs.io/en/latest/)
 
 ### Language(s)
-Python, C
+Python, C, OpenCL
 
 ### Compilation Notes
 Trivial to install by using pip install (see website). There are instructions to install from source and track the development using git. Make sure to make use of the Python virtualenv, as using sudo sometimes causes it to fail on compilation. Also, if the code for compiling to OpenCL is in another directory, make sure PySPH has the correct permissions to access it to generate a binary!
