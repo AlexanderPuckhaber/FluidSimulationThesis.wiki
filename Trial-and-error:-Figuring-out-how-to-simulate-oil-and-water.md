@@ -4,7 +4,7 @@ I wanted to simulate a mutiphase interaction between fluids of different densiti
 
 ![0a2415b_oil-0.5.gif](https://github.com/AlexanderPuckhaber/PySPH_Data/blob/master/hydrostatic_tank_mixing_tests/0a2415b_oil-0.5.gif)
 
-It appears successful - the high-density "water" switches places with the low-density "oil" to become more stable. However, one can visibly see some "oil" stuck in patches at the bottom of the tank, almost as if it is being crowded by the other particles...
+It appears successful - the high-density "water" begins to switch places with the low-density "oil" to become more stable. However, it seems a bit bouncy - does the method scale up?
 
 ![32aa7a1_oil-0.05.gif](https://github.com/AlexanderPuckhaber/PySPH_Data/blob/master/hydrostatic_tank_mixing_tests/32aa7a1_oil-0.05.gif)
 
