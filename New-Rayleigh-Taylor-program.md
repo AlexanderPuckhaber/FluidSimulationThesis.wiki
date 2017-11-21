@@ -9,3 +9,6 @@ cpu_time: 9669.958323955536
 ![rayleigh-taylor-temperature output](https://github.com/AlexanderPuckhaber/PySPH_Data/blob/master/rayleigh_taylor_temparature/rayleigh_taylor_temperature.gif)
 
 cpu_time: 9034.02183508873
+
+[put graph of 4 test runs here]
+[writeup commentary]
