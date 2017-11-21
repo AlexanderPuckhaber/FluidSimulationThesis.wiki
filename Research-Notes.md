@@ -9,7 +9,7 @@ Modifications to PySPH:
 
 ### [Attempting to implement the Mixture Particle model](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/PySPH---Attempting-to-implement-the-Mixture-Particle-model)
 
-### 
+### [New Rayleigh-Taylor program](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/New-Rayleigh-Taylor-program)
 
 
 ## Trends/Writing the paper //link later
