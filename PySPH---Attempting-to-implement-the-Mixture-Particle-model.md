@@ -36,7 +36,3 @@ Requiring the user to create a process_term to handle different density phases/m
 
 So I modified the StateEquation, making it use the individual rho0 of each particle for computing pressure and renamed it [StateEquationVariableRho0](
 https://github.com/AlexanderPuckhaber/FluidSimulationThesis/blob/f94258e4b326c6daa4452f0f9e426fd84ddfbc1c/pysph/sph/misc/mixture_particle_equations.py#L43). I put it in a modification of TVFScheme and tested the new method.
-
-### Mixing Mixture Particles
-
-[put stuff here, link stuff]
