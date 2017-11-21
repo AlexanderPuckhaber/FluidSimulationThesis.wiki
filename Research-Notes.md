@@ -7,6 +7,11 @@ Modifications to PySPH:
 
 ### [PySPH Diffusion](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/PySPH---Diffusion)
 
+### [Attempting to implement the Mixture Particle model](https://github.com/AlexanderPuckhaber/FluidSimulationThesis/wiki/PySPH---Attempting-to-implement-the-Mixture-Particle-model)
+
+### 
+
+
 ## Trends/Writing the paper //link later
 
 The researcher keeps track of the overall direction of the project, including trends found in existing SPH projects and notes that will help the researcher write the final paper.
